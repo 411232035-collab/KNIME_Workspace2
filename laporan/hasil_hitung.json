@@ -1,0 +1,437 @@
+{
+  "soal1": {
+    "data": [
+      {
+        "ID": 1,
+        "Product": "A",
+        "Category": "Electronics",
+        "Revenue": 1500,
+        "Quantity": 3
+      },
+      {
+        "ID": 2,
+        "Product": "B",
+        "Category": "Furniture",
+        "Revenue": 300,
+        "Quantity": 2
+      },
+      {
+        "ID": 3,
+        "Product": "C",
+        "Category": "Electronics",
+        "Revenue": 7200,
+        "Quantity": 8
+      },
+      {
+        "ID": 4,
+        "Product": "D",
+        "Category": "Furniture",
+        "Revenue": 250,
+        "Quantity": 1
+      },
+      {
+        "ID": 5,
+        "Product": "E",
+        "Category": "Electronics",
+        "Revenue": 1800,
+        "Quantity": 4
+      },
+      {
+        "ID": 6,
+        "Product": "F",
+        "Category": "Electronics",
+        "Revenue": 9000,
+        "Quantity": 10
+      },
+      {
+        "ID": 7,
+        "Product": "G",
+        "Category": "Furniture",
+        "Revenue": 320,
+        "Quantity": 2
+      }
+    ],
+    "mean_sebelum": 2910.0,
+    "mean_sesudah": 834.0,
+    "q1": 300,
+    "q3": 1800,
+    "iqr": 1500,
+    "lower": -1950.0,
+    "upper": 4050.0,
+    "outlier_ids": [
+      3,
+      6
+    ],
+    "outlier_data": [
+      {
+        "ID": 3,
+        "Product": "C",
+        "Category": "Electronics",
+        "Revenue": 7200,
+        "Quantity": 8
+      },
+      {
+        "ID": 6,
+        "Product": "F",
+        "Category": "Electronics",
+        "Revenue": 9000,
+        "Quantity": 10
+      }
+    ],
+    "clean_data": [
+      {
+        "ID": 1,
+        "Product": "A",
+        "Category": "Electronics",
+        "Revenue": 1500,
+        "Quantity": 3
+      },
+      {
+        "ID": 2,
+        "Product": "B",
+        "Category": "Furniture",
+        "Revenue": 300,
+        "Quantity": 2
+      },
+      {
+        "ID": 4,
+        "Product": "D",
+        "Category": "Furniture",
+        "Revenue": 250,
+        "Quantity": 1
+      },
+      {
+        "ID": 5,
+        "Product": "E",
+        "Category": "Electronics",
+        "Revenue": 1800,
+        "Quantity": 4
+      },
+      {
+        "ID": 7,
+        "Product": "G",
+        "Category": "Furniture",
+        "Revenue": 320,
+        "Quantity": 2
+      }
+    ],
+    "selisih_mean": 2076.0,
+    "penurunan_persen": 71.34020618556701
+  },
+  "soal2": {
+    "data": [
+      {
+        "ID": 1,
+        "Age": 25,
+        "Experience": 2,
+        "Training_Hours": 40,
+        "Projects": 3,
+        "Performance": 70
+      },
+      {
+        "ID": 2,
+        "Age": 30,
+        "Experience": 5,
+        "Training_Hours": 35,
+        "Projects": 5,
+        "Performance": 80
+      },
+      {
+        "ID": 3,
+        "Age": 35,
+        "Experience": 10,
+        "Training_Hours": 20,
+        "Projects": 6,
+        "Performance": 85
+      },
+      {
+        "ID": 4,
+        "Age": 40,
+        "Experience": 15,
+        "Training_Hours": 10,
+        "Projects": 8,
+        "Performance": 88
+      },
+      {
+        "ID": 5,
+        "Age": 28,
+        "Experience": 4,
+        "Training_Hours": 45,
+        "Projects": 4,
+        "Performance": 75
+      }
+    ],
+    "korelasi": {
+      "Age": {
+        "r": 0.9694268473563634,
+        "p": 0.006387669775212468,
+        "abs_r": 0.9694268473563634
+      },
+      "Experience": {
+        "r": 0.939514988230725,
+        "p": 0.017693980785957936,
+        "abs_r": 0.939514988230725
+      },
+      "Training_Hours": {
+        "r": -0.9043939875489616,
+        "p": 0.034973043626639486,
+        "abs_r": 0.9043939875489616
+      },
+      "Projects": {
+        "r": 0.9684438416701509,
+        "p": 0.006697205281039779,
+        "abs_r": 0.9684438416701509
+      }
+    },
+    "paling_kuat": "Age",
+    "fitur_kuat": [
+      "Age",
+      "Projects",
+      "Experience",
+      "Training_Hours"
+    ],
+    "urutan": [
+      "Age",
+      "Projects",
+      "Experience",
+      "Training_Hours"
+    ]
+  },
+  "soal3": {
+    "data": [
+      {
+        "ID": 1,
+        "Age": 22,
+        "Income": 20,
+        "Spending_Score": 80,
+        "Cluster": 1
+      },
+      {
+        "ID": 2,
+        "Age": 25,
+        "Income": 25,
+        "Spending_Score": 60,
+        "Cluster": 2
+      },
+      {
+        "ID": 3,
+        "Age": 30,
+        "Income": 35,
+        "Spending_Score": 40,
+        "Cluster": 2
+      },
+      {
+        "ID": 4,
+        "Age": 40,
+        "Income": 60,
+        "Spending_Score": 20,
+        "Cluster": 0
+      },
+      {
+        "ID": 5,
+        "Age": 35,
+        "Income": 70,
+        "Spending_Score": 10,
+        "Cluster": 0
+      },
+      {
+        "ID": 6,
+        "Age": 23,
+        "Income": 22,
+        "Spending_Score": 85,
+        "Cluster": 1
+      },
+      {
+        "ID": 7,
+        "Age": 45,
+        "Income": 65,
+        "Spending_Score": 15,
+        "Cluster": 0
+      }
+    ],
+    "profil": [
+      {
+        "klaster": 0,
+        "jumlah": 3,
+        "ids": [
+          4,
+          5,
+          7
+        ],
+        "rata_age": 40.0,
+        "rata_income": 65.0,
+        "rata_spending": 15.0,
+        "centroid": [
+          40.0,
+          65.0,
+          15.0
+        ]
+      },
+      {
+        "klaster": 1,
+        "jumlah": 2,
+        "ids": [
+          1,
+          6
+        ],
+        "rata_age": 22.5,
+        "rata_income": 21.0,
+        "rata_spending": 82.5,
+        "centroid": [
+          22.5,
+          21.0,
+          82.5
+        ]
+      },
+      {
+        "klaster": 2,
+        "jumlah": 2,
+        "ids": [
+          2,
+          3
+        ],
+        "rata_age": 27.5,
+        "rata_income": 30.0,
+        "rata_spending": 50.0,
+        "centroid": [
+          27.5,
+          30.0,
+          50.0
+        ]
+      }
+    ],
+    "inertia": 427.5
+  },
+  "soal4": {
+    "data": [
+      {
+        "ID": 1,
+        "Size_m2": 50,
+        "Rooms": 2,
+        "Distance_to_City": 5,
+        "Price": 300
+      },
+      {
+        "ID": 2,
+        "Size_m2": 70,
+        "Rooms": 3,
+        "Distance_to_City": 8,
+        "Price": 350
+      },
+      {
+        "ID": 3,
+        "Size_m2": 100,
+        "Rooms": 4,
+        "Distance_to_City": 10,
+        "Price": 400
+      },
+      {
+        "ID": 4,
+        "Size_m2": 120,
+        "Rooms": 5,
+        "Distance_to_City": 12,
+        "Price": 420
+      },
+      {
+        "ID": 5,
+        "Size_m2": 80,
+        "Rooms": 3,
+        "Distance_to_City": 6,
+        "Price": 380
+      },
+      {
+        "ID": 6,
+        "Size_m2": 150,
+        "Rooms": 6,
+        "Distance_to_City": 15,
+        "Price": 500
+      }
+    ],
+    "koefisien": [
+      2.310151878497203,
+      -0.8553157474020789,
+      -6.449240607513996
+    ],
+    "intercept": 230.449240607514,
+    "koefisien_full": [
+      4.499999999999995,
+      -76.42857142857115,
+      4.285714285714235
+    ],
+    "intercept_full": 217.14285714285705,
+    "r2_test": 0.867694585754258,
+    "rmse_test": 18.186905608551314,
+    "r2_all": 0.9831443138070961,
+    "rmse_all": 8.01783725737273,
+    "n_train": 4,
+    "n_test": 2,
+    "test_ids": [
+      6,
+      3
+    ],
+    "prediksi_test": [
+      {
+        "id": 6,
+        "aktual": 500.0,
+        "prediksi": 475.101518784972
+      },
+      {
+        "id": 3,
+        "aktual": 400.0,
+        "prediksi": 393.55075939248604
+      }
+    ],
+    "rumus_split": "Price = 230.45 + 2.31*Size_m2 - 0.86*Rooms - 6.45*Distance_to_City",
+    "rumus_full": "Price = 217.14 + 4.50*Size_m2 - 76.43*Rooms + 4.29*Distance_to_City"
+  },
+  "soal5": {
+    "data": [
+      {
+        "ID": 1,
+        "Product": "A",
+        "Revenue": 1000,
+        "Cost": 700,
+        "Profit": 300,
+        "Cost_baru": 770.0000000000001,
+        "Profit_baru": 229.9999999999999
+      },
+      {
+        "ID": 2,
+        "Product": "B",
+        "Revenue": 2000,
+        "Cost": 1300,
+        "Profit": 700,
+        "Cost_baru": 1430.0000000000002,
+        "Profit_baru": 569.9999999999998
+      },
+      {
+        "ID": 3,
+        "Product": "C",
+        "Revenue": 1500,
+        "Cost": 800,
+        "Profit": 700,
+        "Cost_baru": 880.0000000000001,
+        "Profit_baru": 619.9999999999999
+      },
+      {
+        "ID": 4,
+        "Product": "D",
+        "Revenue": 1800,
+        "Cost": 1000,
+        "Profit": 800,
+        "Cost_baru": 1100.0,
+        "Profit_baru": 700.0
+      }
+    ],
+    "total_revenue": 6300.0,
+    "total_cost": 3800.0,
+    "total_profit": 2500.0,
+    "total_cost_baru": 4180.0,
+    "total_profit_baru": 2119.9999999999995,
+    "penurunan_profit": 380.00000000000045,
+    "penurunan_persen": 15.200000000000019,
+    "margin_lama": 39.682539682539684,
+    "margin_baru": 33.650793650793645,
+    "kenaikan_cost": 380.0
+  }
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>Soal 2 — Linear Correlation</title><style>
+* { box-sizing: border-box; }
+body { margin:0; font-family:'Segoe UI',Arial,sans-serif; background:#f0f2f5; color:#222; }
+.titlebar { background:#2c3e50; color:#fff; padding:10px 16px; font-size:14px; font-weight:600; display:flex; justify-content:space-between; }
+.titlebar .right { font-weight:400; font-size:12px; opacity:.8; }
+.canvas { background:#fafafa; background-image:radial-gradient(#d5d9de 1px, transparent 1px); background-size:20px 20px; min-height:560px; padding:28px 22px; position:relative; }
+.flow { display:flex; align-items:flex-start; gap:0; flex-wrap:wrap; }
+.node { width:118px; min-height:70px; background:#fff; border:1px solid #b8c0c8; border-radius:6px; box-shadow:0 2px 4px rgba(0,0,0,.12); position:relative; text-align:center; padding:10px 6px 6px; margin-right:34px; margin-bottom:26px; }
+.node:last-child { margin-right:0; }
+.node .lights { position:absolute; top:5px; left:7px; display:flex; gap:3px; }
+.node .lights i { width:8px; height:8px; border-radius:50%; display:block; border:1px solid rgba(0,0,0,.25); }
+.node .l-red { background:#e74c3c; } .node .l-yellow { background:#f1c40f; } .node .l-green { background:#2ecc71; }
+.node .icon { font-size:20px; margin-top:4px; }
+.node .label { font-size:11px; font-weight:600; margin-top:4px; line-height:1.25; }
+.node .num { font-size:10px; color:#888; margin-top:3px; }
+.node .ports { position:absolute; top:28px; right:-7px; width:12px; height:12px; border:2px solid #7f8c8d; border-radius:50%; background:#fff; }
+.node .ports.left { left:-7px; right:auto; }
+.arrow { align-self:center; width:30px; height:2px; background:#5b8db8; position:relative; margin-right:4px; }
+.arrow:after { content:''; position:absolute; right:-1px; top:-4px; border-left:7px solid #5b8db8; border-top:5px solid transparent; border-bottom:5px solid transparent; }
+.note { position:absolute; font-size:11px; color:#2c3e50; background:#fffbe6; border-left:3px solid #f1c40f; padding:6px 10px; border-radius:3px; }
+.dialog { width:760px; margin:22px auto; background:#fff; border:1px solid #aab2bd; border-radius:5px; box-shadow:0 6px 20px rgba(0,0,0,.18); overflow:hidden; }
+.dlghead { background:linear-gradient(#f8f9fa,#e9ecef); border-bottom:1px solid #ced4da; padding:10px 14px; font-weight:700; font-size:14px; display:flex; justify-content:space-between; }
+.dlghead .x { color:#888; }
+.tabs { display:flex; border-bottom:1px solid #ddd; background:#f5f6f7; padding:0 12px; }
+.tabs span { padding:8px 14px; font-size:12px; border-bottom:2px solid transparent; }
+.tabs span.active { border-bottom-color:#2e86c1; font-weight:700; color:#2e86c1; }
+.dlgbody { padding:16px 20px; min-height:300px; }
+.row { display:flex; align-items:center; margin:10px 0; font-size:13px; }
+.row label { width:190px; font-weight:600; flex-shrink:0; }
+.row input[type=text], .row select { flex:1; padding:6px 8px; border:1px solid #b9c2cc; border-radius:3px; font-family:Consolas,monospace; font-size:12px; background:#fff; }
+.chk { width:14px; height:14px; accent-color:#2e86c1; }
+.code { background:#f4f6f8; border:1px solid #ccd4dc; border-radius:3px; padding:10px; font-family:Consolas,monospace; font-size:12px; white-space:pre-wrap; flex:1; }
+.dlgfoot { padding:10px 16px; border-top:1px solid #ddd; background:#f5f6f7; text-align:right; }
+.btn { display:inline-block; padding:6px 16px; margin-left:8px; border:1px solid #aab2bd; border-radius:3px; background:#fff; font-size:12px; }
+.btn.primary { background:#2e86c1; color:#fff; border-color:#2e86c1; }
+.section { font-weight:700; font-size:12px; color:#2c3e50; margin:14px 0 6px; border-bottom:1px solid #e0e4e8; padding-bottom:4px; }
+.result { width:820px; margin:22px auto; background:#fff; border:1px solid #aab2bd; border-radius:5px; box-shadow:0 6px 20px rgba(0,0,0,.15); overflow:hidden; }
+.restitle { background:#eef2f6; padding:8px 14px; font-weight:700; font-size:13px; border-bottom:1px solid #ccd4dc; }
+table { border-collapse:collapse; width:100%; font-size:12px; }
+th { background:#dfe7ef; border:1px solid #c4cfd9; padding:6px 10px; text-align:left; font-weight:700; }
+td { border:1px solid #dce2e8; padding:5px 10px; }
+tr:nth-child(even) td { background:#f7f9fb; }
+.hl { background:#fff3cd !important; font-weight:700; }
+.ok { color:#1e8449; font-weight:700; } .bad { color:#c0392b; font-weight:700; }
+.big { font-size:15px; font-weight:700; margin:10px 0; }
+.badge { display:inline-block; padding:3px 9px; border-radius:10px; font-size:11px; font-weight:700; color:#fff; }
+.b-blue { background:#2e86c1; } .b-green { background:#27ae60; } .b-orange { background:#e67e22; }
+</style></head>
+<body><div class='titlebar'><span>KNIME Analytics Platform 5.2 — Soal 2 — Linear Correlation</span><span class='right'>Agus Salim • KNIME_Workspace</span></div><div class='dialog'><div class='dlghead'><span>Configure Linear Correlation — #2</span><span class='x'>✕</span></div>
+<div class='tabs'><span class='active'>Columns</span><span>Flow Variables</span><span>Options</span></div>
+<div class='dlgbody'>
+<div class='section'>Include columns (centang variabel numerik)</div>
+<div class='row'><label>Age</label><input type='checkbox' class='chk' checked></div>
+<div class='row'><label>Experience</label><input type='checkbox' class='chk' checked></div>
+<div class='row'><label>Training_Hours</label><input type='checkbox' class='chk' checked></div>
+<div class='row'><label>Projects</label><input type='checkbox' class='chk' checked></div>
+<div class='row'><label>Performance (output)</label><input type='checkbox' class='chk' checked></div>
+<div class='section'>Options</div>
+<div class='row'><label>Correlation measure</label><select><option>Pearson (numeric ↔ numeric)</option></select></div>
+<div class='row'><label>p-value alternative</label><select><option>Two-sided</option></select></div>
+<div class='row'><label>Column pairs filter</label><select><option>Compatible pairs</option></select></div>
+<div class='result'><div class='restitle'>Preview — Koefisien Korelasi terhadap Performance</div><table><tr><th>Fitur</th><th>Pearson r</th><th>p-value</th><th>|r|</th><th>Kategori</th></tr><tr><td>Age</td><td>+0.9694</td><td>0.0064</td><td>0.9694</td><td><span class='badge b-green'>KUAT (&gt;0.7)</span></td></tr><tr><td>Projects</td><td>+0.9684</td><td>0.0067</td><td>0.9684</td><td><span class='badge b-green'>KUAT (&gt;0.7)</span></td></tr><tr><td>Experience</td><td>+0.9395</td><td>0.0177</td><td>0.9395</td><td><span class='badge b-green'>KUAT (&gt;0.7)</span></td></tr><tr><td>Training_Hours</td><td>-0.9044</td><td>0.0350</td><td>0.9044</td><td><span class='badge b-green'>KUAT (&gt;0.7)</span></td></tr></table></div></div><div class='dlgfoot'><span class='btn'>Cancel</span><span class='btn primary'>OK</span></div></div></body></html>
